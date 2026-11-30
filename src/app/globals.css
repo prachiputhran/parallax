@@ -75,3 +75,17 @@
 .experience-document-link{display:inline-block;margin:5px 0 0;padding:8px 11px;border:1px solid #75658f;color:#c7bbdf;font:9px var(--mono);letter-spacing:.08em;transition:.2s}
 .experience-document-link span{color:var(--cyan);padding-left:8px}
 .experience-document-link:hover{border-color:var(--cyan);color:#fff}
+
+/* Editable document placeholders and four certificate spaces */
+.document-slot{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:20px;padding-top:14px;border-top:1px dashed var(--line)}
+.document-slot>span,.resume-label{font:8px var(--mono);letter-spacing:.14em;color:var(--cyan)}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.certificate-slot{min-height:150px;display:grid;grid-template-columns:32px 1fr;gap:8px 14px;align-content:start;padding:22px;border:1px dashed #75658f;background:linear-gradient(135deg,#17132388,#0b0a1088)}
+.certificate-number{font:10px var(--mono);color:var(--violet);padding-top:4px}
+.certificate-slot h3{margin:0 0 7px;font-size:14px;font-weight:500;letter-spacing:.02em}
+.certificate-slot p{margin:0;color:#898195;font-size:11px;line-height:1.6}
+.certificate-link{grid-column:2;justify-self:start;margin-top:9px;font:8px var(--mono);letter-spacing:.09em;color:#c7bbdf;border-bottom:1px solid #75658f;padding-bottom:5px}
+.certificate-link span{color:var(--cyan);padding-left:6px}
+.resume-slot{display:grid;justify-items:start;gap:9px}
+.resume-slot small{color:#777083;font-size:10px}
+@media(max-width:680px){.certificate-grid{grid-template-columns:1fr}.certificate-slot{min-height:125px}.document-slot{gap:9px}}
