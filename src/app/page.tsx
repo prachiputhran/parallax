@@ -156,13 +156,13 @@ export default function Home() {
               <button className="experience-trigger" onClick={() => setExpandedExperience(expandedExperience === "squirrel" ? null : "squirrel")} aria-expanded={expandedExperience === "squirrel"}>
                 <span className="experience-index">01</span><span className="experience-main"><strong>Squirrel Compliancy Solutions</strong><small>Software Engineer Intern · Backend &amp; Engineering Analytics</small></span><span className="experience-period">JUN — DEC 2026</span><span className="experience-toggle">{expandedExperience === "squirrel" ? "−" : "+"}</span>
               </button>
-              {expandedExperience === "squirrel" && <div className="experience-detail"><p>Contributed to backend-focused engineering workflows and release intelligence, translating project data into clearer operational visibility for engineering teams.</p><ul><li>Built Python-based processing and GitHub Projects API synchronisation workflows.</li><li>Worked on release dashboards and views for project managers, team leads and individual contributors.</li><li>Analysed release progress, overdue work, status distribution and delivery trends.</li></ul><div className="experience-tools"><span>PYTHON</span><span>GITHUB PROJECTS API</span><span>DATA ANALYSIS</span><span>DASHBOARDS</span></div><a className="experience-document-link" href="/documents/squirrel-offer-letter.pdf" target="_blank" rel="noreferrer">VIEW OFFER LETTER <span>↗</span></a></div>}
+              {expandedExperience === "squirrel" && <div className="experience-detail"><p>Contributed to backend-focused engineering workflows and release intelligence, translating project data into clearer operational visibility for engineering teams.</p><ul><li>Built Python-based processing and GitHub Projects API synchronisation workflows.</li><li>Worked on release dashboards and views for project managers, team leads and individual contributors.</li><li>Analysed release progress, overdue work, status distribution and delivery trends.</li></ul><div className="experience-tools"><span>PYTHON</span><span>GITHUB PROJECTS API</span><span>DATA ANALYSIS</span><span>DASHBOARDS</span></div><div className="document-slot"><span>OFFER LETTER</span><a className="experience-document-link" href="#">ADD OFFER LETTER LINK <span>↗</span></a></div></div>}
             </article>
             <article className={expandedExperience === "ndt" ? "experience-item expanded" : "experience-item"}>
               <button className="experience-trigger" onClick={() => setExpandedExperience(expandedExperience === "ndt" ? null : "ndt")} aria-expanded={expandedExperience === "ndt"}>
                 <span className="experience-index">02</span><span className="experience-main"><strong>Innovative NDT</strong><small>Business Analyst Intern · Data &amp; Power BI</small></span><span className="experience-period">JAN — JUN 2026</span><span className="experience-toggle">{expandedExperience === "ndt" ? "−" : "+"}</span>
               </button>
-              {expandedExperience === "ndt" && <div className="experience-detail"><p>Supported business reporting and operational visibility by translating business requirements into practical data dashboards.</p><ul><li>Designed and delivered 8+ Power BI KPI dashboards.</li><li>Organised operational metrics into clear, decision-supporting reports.</li><li>Helped streamline recurring reporting, saving approximately three hours per week.</li></ul><div className="experience-tools"><span>POWER BI</span><span>DATA ANALYSIS</span><span>KPIs</span><span>REPORTING</span></div><a className="experience-document-link" href="/documents/innovative-ndt-offer-letter.pdf" target="_blank" rel="noreferrer">VIEW OFFER LETTER <span>↗</span></a></div>}
+              {expandedExperience === "ndt" && <div className="experience-detail"><p>Supported business reporting and operational visibility by translating business requirements into practical data dashboards.</p><ul><li>Designed and delivered 8+ Power BI KPI dashboards.</li><li>Organised operational metrics into clear, decision-supporting reports.</li><li>Helped streamline recurring reporting, saving approximately three hours per week.</li></ul><div className="experience-tools"><span>POWER BI</span><span>DATA ANALYSIS</span><span>KPIs</span><span>REPORTING</span></div><div className="document-slot"><span>OFFER LETTER</span><a className="experience-document-link" href="#">ADD OFFER LETTER LINK <span>↗</span></a></div></div>}
             </article>
           </div>
         </div>
@@ -197,14 +197,21 @@ export default function Home() {
         <div className="achievements-intro"><div><p className="micro-label">A RECORD OF PROGRESS</p><h2>Proof of<br/><em>practice.</em></h2></div><p>A growing collection of certifications, credentials and milestones earned along the way.</p></div>
         <div className="achievement-list">
           <article className="achievement-item"><span className="achievement-icon">✳</span><div><h3>SAP Certified Associate — Back-End Developer</h3><p>SAP ABAP Cloud · Issued July 2026 · Valid through July 2027</p></div><span className="achievement-status">CREDENTIAL</span></article>
-          <div className="achievement-note">CERTIFICATE DOCUMENTS WILL BE ADDED HERE AS THE COLLECTION GROWS.</div>
+          <div className="certificate-grid">
+          {["CERTIFICATE 01", "CERTIFICATE 02", "CERTIFICATE 03", "CERTIFICATE 04"].map((label, index) => <article className="certificate-slot" key={label}>
+            <span className="certificate-number">0{index + 1}</span>
+            <div><h3>{label}</h3><p>Reserved for an important certification or achievement.</p></div>
+            <a href="#" className="certificate-link">ADD CERTIFICATE LINK <span>↗</span></a>
+          </article>)}
+        </div>
+        <p className="achievement-note">FOUR RESERVED SPACES — ADD YOUR CERTIFICATE URLS WHEN READY.</p>
         </div>
       </section>
 
       <footer id="connect" className="section section-connect">
         <div className="section-head"><span className="section-number">07 — CONNECTION</span><span className="section-tag">OPEN TO WHAT'S NEXT</span></div>
         <p className="micro-label">HAVE A QUESTION, IDEA OR COLLABORATION?</p><h2>Let&apos;s make<br/><em>something meaningful.</em></h2>
-        <div className="connect-bottom"><div className="connect-actions"><a className="email-link" href="mailto:prachiputhran1007@gmail.com">prachiputhran1007@gmail.com <span>↗</span></a><a className="cv-link" href="/documents/prachi-puthran-cv.pdf" target="_blank" rel="noreferrer">DOWNLOAD CV <span>↓</span></a></div><div className="social-links">
+        <div className="connect-bottom"><div className="connect-actions"><a className="email-link" href="mailto:prachiputhran1007@gmail.com">prachiputhran1007@gmail.com <span>↗</span></a><div className="resume-slot"><span className="resume-label">RESUME / CV</span><a className="cv-link" href="#">ADD RESUME LINK <span>↗</span></a><small>Replace the # in the link with your resume URL when you upload it.</small></div></div><div className="social-links">
           <a href="https://github.com/prachiputhran" target="_blank" rel="noreferrer" aria-label="GitHub"><Mark kind="github"/></a>
           <a href="https://prachitv-asc22n8h.manus.space/#sitcom-credits" target="_blank" rel="noreferrer" aria-label="Personal website"><Mark kind="globe"/></a>
           <a href="mailto:prachiputhran1007@gmail.com" aria-label="Email"><Mark kind="mail"/></a>
