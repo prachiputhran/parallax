@@ -195,17 +195,29 @@ export default function Home() {
       <section id="achievements" className="section section-achievements">
         <div className="section-head"><span className="section-number">06 — ACHIEVEMENTS</span><span className="section-tag">MILESTONES &amp; CREDENTIALS</span></div>
         <div className="achievements-intro"><div><p className="micro-label">A RECORD OF PROGRESS</p><h2>Proof of<br/><em>practice.</em></h2></div><p>A growing collection of certifications, credentials and milestones earned along the way.</p></div>
-        <div className="achievement-list">
-          <article className="achievement-item"><span className="achievement-icon">✳</span><div><h3>SAP Certified Associate — Back-End Developer</h3><p>SAP ABAP Cloud · Issued July 2026 · Valid through July 2027</p></div><span className="achievement-status">CREDENTIAL</span></article>
-          <div className="certificate-grid">
-          {["CERTIFICATE 01", "CERTIFICATE 02", "CERTIFICATE 03", "CERTIFICATE 04"].map((label, index) => <article className="certificate-slot" key={label}>
-            <span className="certificate-number">0{index + 1}</span>
-            <div><h3>{label}</h3><p>Reserved for an important certification or achievement.</p></div>
-            <a href="#" className="certificate-link">ADD CERTIFICATE LINK <span>↗</span></a>
-          </article>)}
+        <div className="certificate-grid">
+          <article className="certificate-slot certificate-earned">
+            <span className="certificate-number">01</span>
+            <div><h3>SAP Certified — Back-End Developer, ABAP Cloud</h3><p>SAP · Issued 17 July 2026 · Valid through 18 July 2027</p></div>
+            <a href="https://www.credly.com/badges/c71f9430-1fa3-4db0-9d33-fc067ead02a5" target="_blank" rel="noreferrer" className="certificate-link">VIEW VERIFIED CREDENTIAL <span>↗</span></a>
+          </article>
+          <article className="certificate-slot certificate-earned">
+            <span className="certificate-number">02</span>
+            <div><h3>Google Advanced Data Analytics Professional Certificate</h3><p>Google Career Certificates · Issued 30 December 2025</p></div>
+            <a href="https://coursera.org/verify/professional-cert/UT3CNH9REJ05" target="_blank" rel="noreferrer" className="certificate-link">VIEW VERIFIED CERTIFICATE <span>↗</span></a>
+          </article>
+          <article className="certificate-slot certificate-earned">
+            <span className="certificate-number">03</span>
+            <div><h3>IBM Business Analyst Professional Certificate</h3><p>IBM · Issued 14 March 2026</p></div>
+            <a href="https://coursera.org/verify/professional-cert/DJAAT401" target="_blank" rel="noreferrer" className="certificate-link">VIEW VERIFIED CERTIFICATE <span>↗</span></a>
+          </article>
+          <article className="certificate-slot certificate-open">
+            <span className="certificate-number">04</span>
+            <div><h3>Next milestone</h3><p>This space is reserved for a future certification.</p></div>
+            <span className="certificate-coming">COMING SOON</span>
+          </article>
         </div>
-        <p className="achievement-note">FOUR RESERVED SPACES — ADD YOUR CERTIFICATE URLS WHEN READY.</p>
-        </div>
+        <p className="achievement-note">SELECT A CREDENTIAL TO OPEN ITS OFFICIAL VERIFICATION PAGE.</p>
       </section>
 
       <footer id="connect" className="section section-connect">
