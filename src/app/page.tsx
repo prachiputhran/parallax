@@ -126,14 +126,14 @@ export default function Home() {
           <div className="orb-cross cross-one"/><div className="orb-cross cross-two"/>
           <div className="orb-caption"><span>FIG. 01</span><span>PERCEPTION / POSSIBILITY</span></div>
         </div>
-        <div className="hero-index">01 <span>/</span> 06</div>
+        <div className="hero-index">01 <span>/</span> 07</div>
       </section>
 
       <section id="about" className="section section-about">
         <div className="section-head"><span className="section-number">01 — THE MIND</span><span className="section-tag">BEHIND THE SYSTEMS</span></div>
         <div className="about-layout">
           <h2>Curiosity is my<br/><em>operating system.</em></h2>
-          <div className="about-text"><p className="lead">I&apos;m Prachi Puthran, an AI &amp; Data Science engineering student interested in building applied AI that is useful, understandable and thoughtfully engineered.</p><p>My work moves across computer vision, explainable AI, agentic workflows and autonomous systems. I&apos;m drawn to the questions behind the technology: what does a model perceive, why does it decide, and how can we make that decision more trustworthy?</p><div className="principles"><span>01 / SEE</span><span>02 / EXPLAIN</span><span>03 / REASON</span><span>04 / BUILD</span></div></div>
+          <div className="about-text"><p className="lead">I&apos;m Prachi Puthran, an AI &amp; Data Science engineering student interested in building applied AI that is useful, understandable and thoughtfully engineered.</p><p>My work moves across computer vision, explainable AI, agentic workflows and autonomous systems. I&apos;m drawn to the questions behind the technology: what does a model perceive, why does it decide, and how can we make that decision more trustworthy?</p><div className="principles"><span>01 / SEE</span><span>02 / EXPLAIN</span><span>03 / REASON</span><span>04 / BUILD</span></div><p className="currently-exploring"><span>NOW EXPLORING</span> Adaptive AI systems, multi-agent collaboration and trustworthy decision-making.</p></div>
         </div>
       </section>
 
@@ -156,13 +156,13 @@ export default function Home() {
               <button className="experience-trigger" onClick={() => setExpandedExperience(expandedExperience === "squirrel" ? null : "squirrel")} aria-expanded={expandedExperience === "squirrel"}>
                 <span className="experience-index">01</span><span className="experience-main"><strong>Squirrel Compliancy Solutions</strong><small>Software Engineer Intern · Backend &amp; Engineering Analytics</small></span><span className="experience-period">JUN — DEC 2026</span><span className="experience-toggle">{expandedExperience === "squirrel" ? "−" : "+"}</span>
               </button>
-              {expandedExperience === "squirrel" && <div className="experience-detail"><p>Contributed to backend-focused engineering workflows and release intelligence, translating project data into clearer operational visibility for engineering teams.</p><ul><li>Built Python-based processing and GitHub Projects API synchronisation workflows.</li><li>Worked on release dashboards and views for project managers, team leads and individual contributors.</li><li>Analysed release progress, overdue work, status distribution and delivery trends.</li></ul><div className="experience-tools"><span>PYTHON</span><span>GITHUB PROJECTS API</span><span>DATA ANALYSIS</span><span>DASHBOARDS</span></div><p className="experience-document-note">Offer letter · To be added</p></div>}
+              {expandedExperience === "squirrel" && <div className="experience-detail"><p>Contributed to backend-focused engineering workflows and release intelligence, translating project data into clearer operational visibility for engineering teams.</p><ul><li>Built Python-based processing and GitHub Projects API synchronisation workflows.</li><li>Worked on release dashboards and views for project managers, team leads and individual contributors.</li><li>Analysed release progress, overdue work, status distribution and delivery trends.</li></ul><div className="experience-tools"><span>PYTHON</span><span>GITHUB PROJECTS API</span><span>DATA ANALYSIS</span><span>DASHBOARDS</span></div><a className="experience-document-link" href="/documents/squirrel-offer-letter.pdf" target="_blank" rel="noreferrer">VIEW OFFER LETTER <span>↗</span></a></div>}
             </article>
             <article className={expandedExperience === "ndt" ? "experience-item expanded" : "experience-item"}>
               <button className="experience-trigger" onClick={() => setExpandedExperience(expandedExperience === "ndt" ? null : "ndt")} aria-expanded={expandedExperience === "ndt"}>
                 <span className="experience-index">02</span><span className="experience-main"><strong>Innovative NDT</strong><small>Business Analyst Intern · Data &amp; Power BI</small></span><span className="experience-period">JAN — JUN 2026</span><span className="experience-toggle">{expandedExperience === "ndt" ? "−" : "+"}</span>
               </button>
-              {expandedExperience === "ndt" && <div className="experience-detail"><p>Supported business reporting and operational visibility by translating business requirements into practical data dashboards.</p><ul><li>Designed and delivered 8+ Power BI KPI dashboards.</li><li>Organised operational metrics into clear, decision-supporting reports.</li><li>Helped streamline recurring reporting, saving approximately three hours per week.</li></ul><div className="experience-tools"><span>POWER BI</span><span>DATA ANALYSIS</span><span>KPIs</span><span>REPORTING</span></div><p className="experience-document-note">Offer letter · To be added</p></div>}
+              {expandedExperience === "ndt" && <div className="experience-detail"><p>Supported business reporting and operational visibility by translating business requirements into practical data dashboards.</p><ul><li>Designed and delivered 8+ Power BI KPI dashboards.</li><li>Organised operational metrics into clear, decision-supporting reports.</li><li>Helped streamline recurring reporting, saving approximately three hours per week.</li></ul><div className="experience-tools"><span>POWER BI</span><span>DATA ANALYSIS</span><span>KPIs</span><span>REPORTING</span></div><a className="experience-document-link" href="/documents/innovative-ndt-offer-letter.pdf" target="_blank" rel="noreferrer">VIEW OFFER LETTER <span>↗</span></a></div>}
             </article>
           </div>
         </div>
@@ -202,11 +202,10 @@ export default function Home() {
       </section>
 
       <footer id="connect" className="section section-connect">
-        <div className="section-head"><span className="section-number">06 — CONNECTION</span><span className="section-tag">OPEN TO WHAT'S NEXT</span></div>
+        <div className="section-head"><span className="section-number">07 — CONNECTION</span><span className="section-tag">OPEN TO WHAT'S NEXT</span></div>
         <p className="micro-label">HAVE A QUESTION, IDEA OR COLLABORATION?</p><h2>Let&apos;s make<br/><em>something meaningful.</em></h2>
         <div className="connect-bottom"><div className="connect-actions"><a className="email-link" href="mailto:prachiputhran1007@gmail.com">prachiputhran1007@gmail.com <span>↗</span></a><a className="cv-link" href="/documents/prachi-puthran-cv.pdf" target="_blank" rel="noreferrer">DOWNLOAD CV <span>↓</span></a></div><div className="social-links">
           <a href="https://github.com/prachiputhran" target="_blank" rel="noreferrer" aria-label="GitHub"><Mark kind="github"/></a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile — update URL"><span className="linkedin-mark">in</span></a>
           <a href="https://prachitv-asc22n8h.manus.space/#sitcom-credits" target="_blank" rel="noreferrer" aria-label="Personal website"><Mark kind="globe"/></a>
           <a href="mailto:prachiputhran1007@gmail.com" aria-label="Email"><Mark kind="mail"/></a>
         </div></div>
