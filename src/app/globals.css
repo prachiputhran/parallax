@@ -68,3 +68,10 @@
  .achievement-item h3{font-size:14px;line-height:1.4}
  .connect-actions{gap:18px}
 }
+
+/* Small supporting details for the About and experience sections */
+.currently-exploring{margin:30px 0 0;padding-left:14px;border-left:1px solid var(--violet);color:#a9a2b3;font-size:12px;line-height:1.8}
+.currently-exploring span{display:block;margin-bottom:5px;color:var(--cyan);font:8px var(--mono);letter-spacing:.13em}
+.experience-document-link{display:inline-block;margin:5px 0 0;padding:8px 11px;border:1px solid #75658f;color:#c7bbdf;font:9px var(--mono);letter-spacing:.08em;transition:.2s}
+.experience-document-link span{color:var(--cyan);padding-left:8px}
+.experience-document-link:hover{border-color:var(--cyan);color:#fff}
