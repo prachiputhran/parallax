@@ -112,7 +112,6 @@ export default function Home() {
       <section className="hero section-shell" aria-labelledby="hero-title">
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-copy">
-          <div className="eyebrow"><span className="pulse-dot"/> APPLIED AI ENGINEER <span className="eyebrow-line"/></div>
           <p className="hero-kicker">INTELLIGENCE IS NEVER ONE-DIMENSIONAL.</p>
           <h1 id="hero-title">A different<br/><em>perspective.</em></h1>
           <p className="hero-description">I build and explore intelligent systems — how they see, reason, collaborate and make decisions.</p>
