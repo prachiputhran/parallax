@@ -8,7 +8,8 @@ const nav = [
   ["03", "Research", "#research"],
   ["04", "Toolkit", "#toolkit"],
   ["05", "Journey", "#journey"],
-  ["06", "Connect", "#connect"],
+  ["06", "Achievements", "#achievements"],
+  ["07", "Connect", "#connect"],
 ];
 
 const projects = [
@@ -54,8 +55,8 @@ const projects = [
     description:
       "This portfolio: an evolving digital space for applied AI, research and engineering. Designed around multiple perspectives, depth and interaction.",
     stack: ["Next.js", "TypeScript", "React", "CSS motion"],
-    href: "https://github.com/prachiputhran",
-    link: "GitHub profile",
+    href: "https://github.com/prachiputhran/parallax",
+    link: "PARALLAX repository",
     visual: "parallax",
     status: "IN DEVELOPMENT",
   },
@@ -80,9 +81,10 @@ function Mark({ kind }: { kind: string }) {
 export default function Home() {
   const [active, setActive] = useState("#top");
   const [menuOpen, setMenuOpen] = useState(false);
+  const [expandedExperience, setExpandedExperience] = useState<string | null>(null);
 
   useEffect(() => {
-    const sections = ["top", "about", "work", "research", "toolkit", "journey", "connect"]
+    const sections = ["top", "about", "work", "research", "toolkit", "journey", "achievements", "connect"]
       .map((id) => document.getElementById(id))
       .filter(Boolean) as HTMLElement[];
     const observer = new IntersectionObserver(
@@ -144,6 +146,26 @@ export default function Home() {
             <div className="project-content"><div className="project-meta"><span>{project.type}</span>{project.status && <span className="status">{project.status}</span>}</div><h3>{project.title}</h3><p>{project.description}</p><div className="stack">{project.stack.map((item) => <span key={item}>{item}</span>)}</div><div className="project-links"><a href={project.href} target="_blank" rel="noreferrer">{project.link} <span>↗</span></a>{project.secondaryHref && <a href={project.secondaryHref} target="_blank" rel="noreferrer">{project.secondaryLink} <span>↗</span></a>}</div></div>
           </article>)}
         </div>
+        <div className="experience-block">
+          <div className="experience-heading">
+            <div><p className="micro-label">BEYOND THE PROJECTS</p><h3>Experience, <em>in practice.</em></h3></div>
+            <span className="experience-count">02 ROLES · 2026</span>
+          </div>
+          <div className="experience-list">
+            <article className={expandedExperience === "squirrel" ? "experience-item expanded" : "experience-item"}>
+              <button className="experience-trigger" onClick={() => setExpandedExperience(expandedExperience === "squirrel" ? null : "squirrel")} aria-expanded={expandedExperience === "squirrel"}>
+                <span className="experience-index">01</span><span className="experience-main"><strong>Squirrel Compliancy Solutions</strong><small>Software Engineer Intern · Backend &amp; Engineering Analytics</small></span><span className="experience-period">JUN — DEC 2026</span><span className="experience-toggle">{expandedExperience === "squirrel" ? "−" : "+"}</span>
+              </button>
+              {expandedExperience === "squirrel" && <div className="experience-detail"><p>Contributed to backend-focused engineering workflows and release intelligence, translating project data into clearer operational visibility for engineering teams.</p><ul><li>Built Python-based processing and GitHub Projects API synchronisation workflows.</li><li>Worked on release dashboards and views for project managers, team leads and individual contributors.</li><li>Analysed release progress, overdue work, status distribution and delivery trends.</li></ul><div className="experience-tools"><span>PYTHON</span><span>GITHUB PROJECTS API</span><span>DATA ANALYSIS</span><span>DASHBOARDS</span></div><p className="experience-document-note">Offer letter · To be added</p></div>}
+            </article>
+            <article className={expandedExperience === "ndt" ? "experience-item expanded" : "experience-item"}>
+              <button className="experience-trigger" onClick={() => setExpandedExperience(expandedExperience === "ndt" ? null : "ndt")} aria-expanded={expandedExperience === "ndt"}>
+                <span className="experience-index">02</span><span className="experience-main"><strong>Innovative NDT</strong><small>Business Analyst Intern · Data &amp; Power BI</small></span><span className="experience-period">JAN — JUN 2026</span><span className="experience-toggle">{expandedExperience === "ndt" ? "−" : "+"}</span>
+              </button>
+              {expandedExperience === "ndt" && <div className="experience-detail"><p>Supported business reporting and operational visibility by translating business requirements into practical data dashboards.</p><ul><li>Designed and delivered 8+ Power BI KPI dashboards.</li><li>Organised operational metrics into clear, decision-supporting reports.</li><li>Helped streamline recurring reporting, saving approximately three hours per week.</li></ul><div className="experience-tools"><span>POWER BI</span><span>DATA ANALYSIS</span><span>KPIs</span><span>REPORTING</span></div><p className="experience-document-note">Offer letter · To be added</p></div>}
+            </article>
+          </div>
+        </div>
         <div className="all-work"><span>MORE EXPERIMENTS &amp; CODE</span><a href="https://github.com/prachiputhran" target="_blank" rel="noreferrer">VIEW GITHUB PROFILE ↗</a></div>
       </section>
 
@@ -170,12 +192,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="achievements" className="section section-achievements">
+        <div className="section-head"><span className="section-number">06 — ACHIEVEMENTS</span><span className="section-tag">MILESTONES &amp; CREDENTIALS</span></div>
+        <div className="achievements-intro"><div><p className="micro-label">A RECORD OF PROGRESS</p><h2>Proof of<br/><em>practice.</em></h2></div><p>A growing collection of certifications, credentials and milestones earned along the way.</p></div>
+        <div className="achievement-list">
+          <article className="achievement-item"><span className="achievement-icon">✳</span><div><h3>SAP Certified Associate — Back-End Developer</h3><p>SAP ABAP Cloud · Issued July 2026 · Valid through July 2027</p></div><span className="achievement-status">CREDENTIAL</span></article>
+          <div className="achievement-note">CERTIFICATE DOCUMENTS WILL BE ADDED HERE AS THE COLLECTION GROWS.</div>
+        </div>
+      </section>
+
       <footer id="connect" className="section section-connect">
         <div className="section-head"><span className="section-number">06 — CONNECTION</span><span className="section-tag">OPEN TO WHAT'S NEXT</span></div>
         <p className="micro-label">HAVE A QUESTION, IDEA OR COLLABORATION?</p><h2>Let&apos;s make<br/><em>something meaningful.</em></h2>
-        <div className="connect-bottom"><a className="email-link" href="mailto:prachiputhran1007@gmail.com">prachiputhran1007@gmail.com <span>↗</span></a><div className="social-links">
+        <div className="connect-bottom"><div className="connect-actions"><a className="email-link" href="mailto:prachiputhran1007@gmail.com">prachiputhran1007@gmail.com <span>↗</span></a><a className="cv-link" href="/documents/prachi-puthran-cv.pdf" target="_blank" rel="noreferrer">DOWNLOAD CV <span>↓</span></a></div><div className="social-links">
           <a href="https://github.com/prachiputhran" target="_blank" rel="noreferrer" aria-label="GitHub"><Mark kind="github"/></a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn — replace with your profile"><span className="linkedin-mark">in</span></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile — update URL"><span className="linkedin-mark">in</span></a>
           <a href="https://prachitv-asc22n8h.manus.space/#sitcom-credits" target="_blank" rel="noreferrer" aria-label="Personal website"><Mark kind="globe"/></a>
           <a href="mailto:prachiputhran1007@gmail.com" aria-label="Email"><Mark kind="mail"/></a>
         </div></div>
